@@ -157,7 +157,6 @@ Push notifications
 👤 Author
 
 Deeksith  Gowda kv
-Real-Time Chat Application Developer
 
 📝 License
 
